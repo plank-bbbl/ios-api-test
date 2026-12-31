@@ -22,6 +22,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: xyz.plankhot.iosapitest
+        PRODUCT_NAME: TestIOSAPI
+        EXECUTABLE_NAME: TestIOSAPI
         INFOPLIST_FILE: App/Info.plist
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         CODE_SIGNING_ALLOWED: "NO"
@@ -34,5 +36,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: xyz.plankhot.iosapitest.widget
+        PRODUCT_NAME: TestWidget
+        EXECUTABLE_NAME: TestWidget
         INFOPLIST_FILE: Widget/Info.plist
         CODE_SIGNING_ALLOWED: "NO"
